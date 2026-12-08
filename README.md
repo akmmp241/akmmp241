@@ -1,34 +1,50 @@
-# **👋Hi i'm Akmal**
----
+## Delivery pipeline
 
-I’m a software engineer who focuses on building reliable and scalable backend applications. I enjoy designing systems that are clean, efficient, and dependable in the long run.
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=akmmp241"><img src="https://www.gitskins.com/api/section/hero?username=akmmp241&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F65152004%3Fu%3D4c8220397c7267d8112bb5942ce8f07ed5478f9b%26v%3D4" alt="akmmp241 hero visual" /></a>
+</p>
 
----
+**Akmal Muhammad Pridianto** · Frontend or full-stack engineer
 
-_<q>For indeed, with hardship (comes) ease, indeed with hardship (comes) ease</q> — Q.S Al-Inshirah 94: 5-6_
+## Operating principles
 
+<pre><code>ROLE        = Frontend or full-stack engineer
+LOCATION    = Semarang
+PUBLIC_REPOS = 56
+COMMUNITY   = 88 followers</code></pre>
 
-## **💻Techstack**
-![](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white) ![](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) ![](https://img.shields.io/badge/Rust-black?style=for-the-badge&logo=rust&logoColor=#E57324)
-![](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) ![](https://img.shields.io/badge/bun-282a36?style=for-the-badge&logo=bun&logoColor=fbf0df) ![](https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white) ![](https://img.shields.io/badge/Express%20js-000000?style=for-the-badge&logo=express&logoColor=white) ![](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=JSON%20web%20tokens&logoColor=white) ![](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white) ![](https://img.shields.io/badge/next%20js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white) ![](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white) ![](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white) ![](https://img.shields.io/badge/redis-%23DD0031.svg?&style=for-the-badge&logo=redis&logoColor=white) ![](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white) ![](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white) ![](https://img.shields.io/badge/Elastic_Search-005571?style=for-the-badge&logo=elasticsearch&logoColor=white) ![](https://img.shields.io/badge/Amazon_Web_Services-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white) ![](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white) ![](https://img.shields.io/badge/Grafana-F2F4F9?style=for-the-badge&logo=grafana&logoColor=orange&labelColor=F2F4F9) ![](https://img.shields.io/badge/Prometheus-000000?style=for-the-badge&logo=prometheus&labelColor=000000)
+god bless
 
-## **🌐Socials**
+## Infrastructure shipped
 
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/akm.mp_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/akmal-muhammad-pridianto-50a878263) [![](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@akmmp241)
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=akmmp241&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F65152004%3Fu%3D4c8220397c7267d8112bb5942ce8f07ed5478f9b%26v%3D4" alt="akmmp241 projects visual" />
+</p>
 
-##  **📊Stats**
-<div align="center">
+## Uptime in motion
 
-![Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=akmmp241&layout=compact&theme=transparent)
-![](https://github-readme-streak-stats.herokuapp.com/?user=akmmp241&layout=compact&theme=transparent)
-![](https://github-readme-stats.vercel.app/api?username=akmmp241&show=reviews,prs_merged&show_icons=true&theme=transparent)
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=akmmp241&theme=github-dark" alt="akmmp241 contribution activity" />
+</p>
 
-</div>
+## Service signals
 
-<div align="center">
-  
-![](https://komarev.com/ghpvc/?username=akmmp241&style=flat-square&abbreviated=true)
-  
-</div>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=akmmp241&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F65152004%3Fu%3D4c8220397c7267d8112bb5942ce8f07ed5478f9b%26v%3D4" alt="akmmp241 stats visual" />
+</p>
 
----
+<p><code>949 contributions</code> · <code>0 day streak</code></p>
+
+## Platform toolkit
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) `Blade` ![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=for-the-badge&logo=svelte&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+
+## Keep it moving
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=akmmp241&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F65152004%3Fu%3D4c8220397c7267d8112bb5942ce8f07ed5478f9b%26v%3D4" alt="akmmp241 social visual" />
+</p>
+
+<a href="https://github.com/akmmp241">GitHub</a> · <a href="https://akmalmp.my.id">Website</a>
+
+<p align="center"><sub>Akmal Muhammad Pridianto · <a href="https://www.gitskins.com/readme-generator?template=community-devops-remix-7hq3">DevOps Remix</a> template by <a href="https://www.gitskins.com/creators/thisisohan">@thisisohan</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=devops">DevOps</a> by GitSkins · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=akmmp241">GitSkins</a></sub></p>
